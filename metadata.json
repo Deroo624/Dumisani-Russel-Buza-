@@ -1,0 +1,6 @@
+{
+  "name": "Zimbabwe Tsetse Knowledge Hub",
+  "description": "An interactive digital museum, reference guide, and field-assistant companion commemorating Zimbabwe's world-renowned tsetse fly management and research heritage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
